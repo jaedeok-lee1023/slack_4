@@ -1,9 +1,7 @@
 name: slack CI
 
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 2 * * 1" # 세계 표준시 기준 월요일 오전 2시, 한국 시간 월요일 오전 11시
+  workflow_dispatch: # 외부 스케줄러(cron-job.org) 및 수동 실행용
 
 jobs:
   post_announcement_message:
