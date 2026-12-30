@@ -57,7 +57,7 @@ HTML_PATH = BASE_DIR / "전기차 충전구역 이용 안내.html"
 GIF_PATH = BASE_DIR / "ev_charging_guide_preview.gif"
 
 # 🖼️ 함께 첨부할 외부 GIF
-EXTRA_GIF_URL = "https://static.wixstatic.com/media/50072f_13185a0a0c534ec1aa83ca0567221595~mv2.gif"
+EXTRA_GIF_URL = "https://static.wixstatic.com/media/50072f_383dd1a108da4b9f950a3e04d268d055~mv2.gif"
 EXTRA_GIF_PATH = BASE_DIR / "ev_charging_extra.gif"
 
 # True: HTML로 만든 GIF + 외부 GIF 둘 다 전송 / False: 외부 GIF만 전송
