@@ -2,6 +2,9 @@ arrow==1.3.0
 certifi==2023.11.17
 charset-normalizer==3.3.2
 idna==3.6
+korean-lunar-calendar==0.3.1
+Pillow==10.4.0
+playwright==1.49.1
 python-dateutil==2.8.2
 python-dotenv==0.21.1
 requests==2.31.0
